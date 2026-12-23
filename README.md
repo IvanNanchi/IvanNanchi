@@ -15,7 +15,7 @@ machine learning.
 
 | Domaine | Technologies et outils |
 |---|---|
-| 💻 **Programmation & développement** | Python, TypeScript, FastAPI, Django |
+| 💻 **Programmation & développement** | Python, TypeScript, FastAPI, Django, Java |
 | ⚙️ **DevOps & collaboration** | Git, GitHub, Docker, bases de CI/CD |
 | 🗄️ **Bases de données** | PostgreSQL, MySQL, SQL |
 | 📊 **Data & machine learning** | Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Jupyter |
@@ -55,6 +55,10 @@ de fidélisation.
 
 **Compétences mobilisées** · Analyse exploratoire, préparation des données
 et visualisation.
+
+## 📊 Mes statistiques GitHub
+
+![Statistiques GitHub](./profile/stats.svg)
 
 
 ## 📫 Me contacter
